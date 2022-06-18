@@ -90,6 +90,15 @@ Make sure your ngrok tunnel is still active, and your database (above) is runnin
 
 1) From the project directory run: `gradle bootRun`
 
-It should run the Spring Boot application without any errors.  If there are errors, work through them.  
+It should run the Spring Boot application without any errors, and show:
+
+`Application availability state ReadinessState changed to ACCEPTING_TRAFFIC`
+
+If there are errors, work through them.  
+
+
+## Test Installing the App to your Development Storefront
+
+
 
 
