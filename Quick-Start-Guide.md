@@ -22,7 +22,14 @@ Since you'll be running the application locally, and Shopify needs to be able to
 
 3) Test ngrok.  If you're using a free account, you will get a random hostname every time you create the tunnel, and can launch it like this: `ngrok http 8080`
 
+If it is able to connect, it will show you a domain name under Forwarding, which will look like `https://XXXXXXX.ngrok.io -> http://localhost:8080`.  You will need this domain name, including the ngrok.io, for configuring your app later on.  Keep in mind, this hostname will change every time you create the tunnel, so you will need to update the application configuration accordingly.
+
+If you have a paid account you can go into your account on the ngrok.io website and under the Cloud Edge menu, you can find Domains.  There you can create a New Domain.  Something like `myshopifyapptest.ngrok.io`, or you can even setup your own custom root domain.  Once that's created, you can use it like this: `ngrok http --subdomain=myshopifyapptest 8080`.
+
 ## Get this project building locally
+1) Clone, fork, or download this project.
+
+2) Make sure you can build it, by going into the project directory and running `grade build -xtest`.  If that doesn't complete successfully, figure out why and get it working.  
 
 
 ## Configure your local application
@@ -30,9 +37,6 @@ Since you'll be running the application locally, and Shopify needs to be able to
 
 
 
-0) Create a Shopify Partner account, and create a new App.  You can pick Custom or Public, and give it a name and URL.  Don't worry too much about the URL or Redirection URLs yet, as we will set these up later.  You can even just use `https://test.com` for each.
-1) Clone, fork, or download this project.
-2) Make sure you can build it, by going into the project directory and running `grade build -xtest`.  If that doesn't complete successfully, figure out why and get it working.  
 3) Go to src/main/resources, and copy application-local-example.yml to application-local.yml
 4) Update this file with the API key, and API secret key from the Shopify App you created in step 0 (as apiKey and apiSecret properties).
 5) Generate an AES encryption key. You can do this easily here - https://www.digitalsanctuary.com/aes-key-generator-free
