@@ -23,7 +23,8 @@ Since you'll be running the application locally, and Shopify needs to be able to
 3) Test ngrok.  If you're using a free account, you will get a random hostname every time you create the tunnel, and can launch it like this: `ngrok http 8080`
 
 If it is able to connect, it will show you a domain name under Forwarding, which will look like:
-`https://XXXXXXX.ngrok.io -> http://localhost:8080`  
+
+`https://XXXXXXX.ngrok.io -> http://localhost:8080`
 
 You will need this domain name, including the ngrok.io, for configuring your app later on.  Keep in mind, this hostname will change every time you create the tunnel, so you will need to update the application configuration accordingly.
 
