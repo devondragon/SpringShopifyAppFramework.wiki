@@ -32,7 +32,7 @@ You will need this domain name, including the ngrok.io, for configuring your app
 
 If you have a paid account you can go into your account on the ngrok.io website and under the Cloud Edge menu, you can find Domains.  There you can create a New Domain.  Something like `myshopifyapptest.ngrok.io`, or you can even setup your own custom root domain.  Once that's created, you can use it like this: 
 
-`ngrok http --subdomain=myshopifyapptest 8080`.
+`ngrok http --subdomain=myshopifyapptest 8080`
 
 ## Get this project building locally
 1) Clone, fork, or download this project.
@@ -42,11 +42,13 @@ If you have a paid account you can go into your account on the ngrok.io website 
 
 ## Configure your local application
 
+1) Go to src/main/resources, and copy application-local-example.yml to application-local.yml
 
+2) Update this file with the API key, and API secret key from the Shopify App you created in step 0 (as apiKey and apiSecret properties).
 
+3) Generate an AES encryption key. You can do this easily here - https://www.digitalsanctuary.com/aes-key-generator-free
 
-3) Go to src/main/resources, and copy application-local-example.yml to application-local.yml
-4) Update this file with the API key, and API secret key from the Shopify App you created in step 0 (as apiKey and apiSecret properties).
-5) Generate an AES encryption key. You can do this easily here - https://www.digitalsanctuary.com/aes-key-generator-free
-6) Put that key into the application-local.yml file under tokenEncryptionKey.
-7) 
+4) Put that key into the application-local.yml file under tokenEncryptionKey.
+
+5) 
+
