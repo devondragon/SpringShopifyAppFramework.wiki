@@ -35,12 +35,16 @@ If you have a paid account you can go into your account on the ngrok.io website 
 
 Instead of using the test.com URLs showing in the video above, use the following URLs:
 
-App URL: `https://$YOUR-NGROK-HOSTNAME.ngrok.io/dash-embedded`
+App URL: 
+
+`https://$YOUR-NGROK-HOSTNAME.ngrok.io/dash-embedded`
+
 
 Allowed redirection URL(s):
 
-`https://$YOUR-NGROK-HOSTNAME.ngrok.io/oauth2/authorization/shopify
-https://$YOUR-NGROK-HOSTNAME.ngrok.io/login/oauth2/code/shopify`
+`https://$YOUR-NGROK-HOSTNAME.ngrok.io/oauth2/authorization/shopify`
+
+`https://$YOUR-NGROK-HOSTNAME.ngrok.io/login/oauth2/code/shopify`
 
 3) Copy down the Shopify App API Key and API Secret Key shown at the end.
 
