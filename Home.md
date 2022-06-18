@@ -1,6 +1,6 @@
 Welcome to the SpringShopifyAppFramework wiki!
 
-Quick Start Guide
+[Quick Start Guide](https://github.com/devondragon/SpringShopifyAppFramework/wiki/Quick-Start-Guide)
 
 
 
