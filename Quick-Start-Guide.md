@@ -20,7 +20,9 @@ Since you'll be running the application locally, and Shopify needs to be able to
 
 2) Download and install the ngrok client. The instructions for install and connecting to your account are under Getting Started.
 
-3) Test ngrok.  If you're using a free account, you will get a random hostname every time you create the tunnel, and can launch it like this: `ngrok http 8080`
+3) Test ngrok.  If you're using a free account, you will get a random hostname every time you create the tunnel, and can launch it like this: 
+
+`ngrok http 8080`
 
 If it is able to connect, it will show you a domain name under Forwarding, which will look like:
 
@@ -28,7 +30,9 @@ If it is able to connect, it will show you a domain name under Forwarding, which
 
 You will need this domain name, including the ngrok.io, for configuring your app later on.  Keep in mind, this hostname will change every time you create the tunnel, so you will need to update the application configuration accordingly.
 
-If you have a paid account you can go into your account on the ngrok.io website and under the Cloud Edge menu, you can find Domains.  There you can create a New Domain.  Something like `myshopifyapptest.ngrok.io`, or you can even setup your own custom root domain.  Once that's created, you can use it like this: `ngrok http --subdomain=myshopifyapptest 8080`.
+If you have a paid account you can go into your account on the ngrok.io website and under the Cloud Edge menu, you can find Domains.  There you can create a New Domain.  Something like `myshopifyapptest.ngrok.io`, or you can even setup your own custom root domain.  Once that's created, you can use it like this: 
+
+`ngrok http --subdomain=myshopifyapptest 8080`.
 
 ## Get this project building locally
 1) Clone, fork, or download this project.
