@@ -74,4 +74,22 @@ Allowed redirection URL(s):
 6) Put your Development Store's hostname under the shopify.test.storeName property.  This field does NOT have a leading http/https, just the hostname.
 
 
+## Setup your database
+
+This will be used to store authorization information and your App's data.  Out of the box the framework is configured to work with a MySQL/MariaDB database, already configured using JPA.  The easiest way to handle this is with a Docker MariaDB container.  
+
+1) Launch a MariaDB database instance as a Docker container:
+
+`docker run -p 127.0.0.1:3306:3306 --name shopify-test -e MARIADB_ROOT_PASSWORD=shopifytestroot -e MARIADB_DATABASE=shopifytest -e MARIADB_USER=shopifytest -e MARIADB_PASSWORD=shopifytest -d mariadb:latest`
+
+
+
+## Run the application framework
+
+Make sure your ngrok tunnel is still active, and your database (above) is running.  Then you can launch the Spring Boot application.  
+
+1) From the project directory run: `gradle bootRun`
+
+It should run the Spring Boot application without any errors.  If there are errors, work through them.  
+
 
