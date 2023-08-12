@@ -6,7 +6,7 @@ This assumes you are starting with a local instance running for development.  Fo
 # Embedded App Quick Start
 
 ## Setup ngrok tunnel
-Since you'll be running the application locally, and Shopify needs to be able to talk to the application's API, you need to make the application publicly accessible.  The easiest way to do that is with a free utility called [grok](https://ngrok.com). It creates a secure network tunnel from a public facing hostname and IP address, back to your computer.  It is free, although a paid account means you won't have to keep reconfiguring your application every time your ngrok hostname changes or have any limits on how long you can leave the tunnel up.  Personally I use ngrok all the time and have found the Pro license to be well worth it.  However, you can easily use the free version for this too.
+Since you'll be running the application locally, and Shopify needs to be able to talk to the application's API, you need to make the application publicly accessible.  The easiest way to do that is with a free utility called [ngrok](https://ngrok.com). It creates a secure network tunnel from a public facing hostname and IP address, back to your computer.  It is free, although a paid account means you won't have to keep reconfiguring your application every time your ngrok hostname changes or have any limits on how long you can leave the tunnel up.  Personally I use ngrok all the time and have found the Pro license to be well worth it.  However, you can easily use the free version for this too.
 
 1) [Sign up](https://dashboard.ngrok.com/signup) for your ngrok account
 
