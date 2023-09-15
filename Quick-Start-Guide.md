@@ -46,7 +46,7 @@ Allowed redirection URL(s):
 
 `https://$YOUR-NGROK-HOSTNAME.ngrok.io/login/oauth2/code/shopify`
 
-3) Copy down the Shopify App API Key and API Secret Key shown at the end.
+3) Copy down the Shopify App Client Id and Client Secret shown at the end.
 
 4) Create a Development Storefront to test with.  Go to the Stores option on the left nav, pick "Development store" as the type, and fill in the rest of the information as needed.  
 
@@ -63,7 +63,7 @@ Allowed redirection URL(s):
 
 1) Go to src/main/resources, and copy application-local-example.yml to application-local.yml
 
-2) Update this file with the API key, and API secret key from the Shopify App you created in step 0 (as apiKey and apiSecret properties).
+2) Update this file with the Client ID, and Client Secret from the Shopify App you created in step 0 (as client-id and client-secret properties).
 
 3) Generate an AES encryption key. You can do this easily here - https://www.digitalsanctuary.com/aes-key-generator-free
 
